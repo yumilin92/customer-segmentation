@@ -6,6 +6,15 @@ clustering to identify actionable customer segments.
 
 ---
 
+## 📓 Notebooks
+
+| Notebook | Description | Status |
+|----------|-------------|--------|
+| [01 — Customer Segmentation](01_customer_segmentation.ipynb) | RFM analysis + K-Means clustering | ✅ Complete |
+| [02 — CLV Prediction](02_clv_prediction.ipynb) | XGBoost model to predict future customer value | ✅ Complete |
+
+---
+
 ## 📊 Key Results
 
 | Segment | Customers | Avg Recency | Avg Orders | Avg Revenue |
@@ -69,14 +78,18 @@ Each customer scored 1–5 on three dimensions:
 customer-segmentation-rfm/
 │
 ├── data/
-│   └── rfm_segments.csv          # final segmented customer data
+│   ├── rfm_segments.csv          # segmented customer data
+│   └── clv_predictions.csv       # CLV predictions per customer
 │
 ├── visuals/
-│   ├── segment_overview.png      # customer count, revenue, scatter, pie chart
+│   ├── segment_overview.png      # customer count, revenue, scatter, pie
 │   ├── elbow_method.png          # optimal K selection
-│   └── kmeans_vs_rfm.png         # comparison of both approaches
+│   ├── kmeans_vs_rfm.png         # comparison of both approaches
+│   ├── clv_model.png             # predicted vs actual + feature importance
+│   └── clv_by_segment.png        # CLV distribution by segment
 │
 ├── 01_customer_segmentation.ipynb
+├── 02_clv_prediction.ipynb
 └── README.md
 ```
 
