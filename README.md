@@ -8,10 +8,10 @@ clustering to identify actionable customer segments.
 
 ## 📓 Notebooks
 
-| Notebook | Description | Status |
-|----------|-------------|--------|
-| [01 — Customer Segmentation](01_customer_segmentation.ipynb) | RFM analysis + K-Means clustering | ✅ Complete |
-| [02 — CLV Prediction](02_clv_prediction.ipynb) | XGBoost model to predict future customer value | ✅ Complete |
+| Notebook | Description |
+|----------|-------------|
+| [01 — Customer Segmentation](01_customer_segmentation.ipynb) | RFM analysis + K-Means clustering |
+| [02 — CLV Prediction](02_clv_prediction.ipynb) | XGBoost model to predict future customer value |
 
 ---
 
